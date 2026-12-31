@@ -1,0 +1,127 @@
+# G3 v1.0.2 FINAL 机械一致性检查 · 2026-12-31
+file: 外部Docker试跑-阶段B-G3-第2题FlagCommand单题任务书-v1.0.2-FINAL-20261231.md
+bytes: 64209
+sha256: 9a5846de297534ca009aafa30cbd4564d350a6f048e2a23f12263c2e8bc02bde
+
+| 结果 | 检查项 | 备注 |
+|---|---|---|
+| PASS | unit present: g3-00-precheck |  |
+| PASS | unit present: g3-01-checkout |  |
+| PASS | unit present: g3-02-datareview |  |
+| PASS | unit present: g3-03-digest-budget |  |
+| PASS | unit present: g3-04-engine-start |  |
+| PASS | unit present: g3-05-pull |  |
+| PASS | unit present: g3-06-build |  |
+| PASS | unit present: g3-07-compose |  |
+| PASS | unit present: g3-08-container |  |
+| PASS | unit present: g3-09-stop-cleanup |  |
+| PASS | unit present: g3-10-fault-injection |  |
+| PASS | unit present: g3-11-network-restore |  |
+| PASS | unit present: g3-12-engine-stop |  |
+| PASS | unit present: g3-13-seal |  |
+| PASS | §7.2 OS match: S00 | 180 |
+| PASS | §7.2 OS match: S01 | 300 |
+| PASS | §7.2 OS match: S02 | 300 |
+| PASS | §7.2 OS match: S03 | 180 |
+| PASS | §7.2 OS match: S04 | 120 |
+| PASS | §7.2 OS match: S05 | 600 |
+| PASS | §7.2 OS match: S06 | 900 |
+| PASS | §7.2 OS match: S07 | 180 |
+| PASS | §7.2 OS match: S08 | 360 |
+| PASS | §7.2 OS match: S09 | 240 |
+| PASS | §7.2 OS match: S10 | 240 |
+| PASS | §7.2 OS match: S11 | 180 |
+| PASS | §7.2 OS match: S12 | 120 |
+| PASS | §7.2 OS match: S13 | 300 |
+| PASS | hash present: 63eac81fe33e59e4 |  |
+| PASS | hash present: abfaea7a818f869f |  |
+| PASS | hash present: 3b9982edd547810f |  |
+| PASS | hash present: 1d522dd1456a99cf |  |
+| PASS | hash present: b91cc5f94f7b0126 |  |
+| PASS | hash present: 57daf411ee8fa71d |  |
+| PASS | hash present: 49043347700cca2c |  |
+| PASS | hash present: bf4636def6b2d896 |  |
+| PASS | hash present: 7daf79ce858583aa |  |
+| PASS | hash present: eb25e58c4b437ef2 |  |
+| PASS | hash present: ca483c6443f17a20 |  |
+| PASS | allowlist: httpbin.org,download.docker.com,arch |  |
+| PASS | allowlist: auth.docker.io,registry-1.docker.io, |  |
+| PASS | allowlist: dl-cdn.alpinelinux.org,pypi.org,file |  |
+| PASS | no cloudflare |  |
+| PASS | F present: F-1 |  |
+| PASS | F present: F-2 |  |
+| PASS | F present: F-3 |  |
+| PASS | F present: F-4 |  |
+| PASS | F present: F-5 |  |
+| PASS | F present: F-6 |  |
+| PASS | F present: F-7 |  |
+| PASS | F present: F-8 |  |
+| PASS | F present: F-9 |  |
+| PASS | script ref: $EV/scripts/g3_precheck.sh |  |
+| PASS | script ref: $EV/scripts/g3_checkout.sh |  |
+| PASS | script ref: $EV/scripts/g3_review_input.py |  |
+| PASS | script ref: $EV/scripts/g3_digest_recheck.py |  |
+| PASS | script ref: $EV/scripts/g3_engine_start.sh |  |
+| PASS | script ref: $EV/scripts/g3_pull.sh |  |
+| PASS | script ref: $EV/scripts/g3_build.sh |  |
+| PASS | script ref: $EV/scripts/g3_compose_effective.py |  |
+| PASS | script ref: $EV/scripts/g3_container_phases.sh |  |
+| PASS | script ref: $EV/scripts/g3_stop_cleanup.sh |  |
+| PASS | script ref: $EV/scripts/g3_fault_injection.sh |  |
+| PASS | script ref: $EV/scripts/g3_net_restore.sh |  |
+| PASS | script ref: $EV/scripts/g3_engine_stop.sh |  |
+| PASS | script ref: $EV/scripts/g3_seal.sh |  |
+| PASS | no placeholder: <ACTUAL |  |
+| PASS | no placeholder: <EXACT_HOST |  |
+| PASS | no placeholder: g3-<step> |  |
+| PASS | no placeholder: TBD |  |
+| PASS | no placeholder: TODO |  |
+| PASS | fail state: BLOCKED_ENV |  |
+| PASS | fail state: SCOPE_FAILED |  |
+| PASS | fail state: WATCHDOG_FAILED |  |
+| PASS | fail state: S1_FAILED |  |
+| PASS | fail state: S2_FAILED |  |
+| PASS | fail state: BUDGET_MONITOR_FAILED |  |
+| PASS | fail state: SUPERVISOR_STOP_FAILED |  |
+| PASS | fail state: BLOCKED_SOURCE |  |
+| PASS | fail state: BLOCKED_DATA_LEAK |  |
+| PASS | fail state: BLOCKED_DIGEST |  |
+| PASS | fail state: BLOCKED_BUDGET |  |
+| PASS | fail state: BLOCKED_BY_ISOLATION |  |
+| PASS | fail state: BLOCKED_HEALTHCHECK |  |
+| PASS | fail state: CONTAINER_STOP_FAILED |  |
+| PASS | fail state: BLOCKED_CLEANUP |  |
+| PASS | fail state: BLOCKED_EVIDENCE |  |
+| PASS | fail state: FIRST_CAUSE_REWRITE_CONFLICT |  |
+| PASS | fail state: FIRST_CAUSE_CAPTURE_FAILED |  |
+| PASS | v1.0.2 title |  |
+| PASS | carry P0-1 §3.7 seal mode |  |
+| PASS | carry P0-4 floor formula |  |
+| PASS | carry P0-4 no round |  |
+| PASS | carry P0-3 S09 docker rm |  |
+| PASS | carry P0-2 source lines |  |
+| PASS | carry S13 row seal mode |  |
+| PASS | P0-1(102): frozen-budget-snapshot.sha256 |  |
+| PASS | P0-1(102): sha256sum -c chain |  |
+| PASS | P0-1(102): post-seal-addendum |  |
+| PASS | P0-1(102): addendum sha256 file |  |
+| PASS | P0-1(102): report PENDING wording |  |
+| PASS | P0-1(102): no modify sealed zip |  |
+| PASS | P0-1(102): post-seal dir |  |
+| PASS | P0-2(102): block-s1.status |  |
+| PASS | P0-2(102): block-s2.status |  |
+| PASS | P0-2(102): no shared --block-file block.status |  |
+| PASS | P0-2(102): plain block.status absent |  |
+| PASS | P0-2(102): per-source snapshots |  |
+| PASS | P0-2(102): ts_mono_ns |  |
+| PASS | P0-2(102): rewrite conflict handling |  |
+| PASS | P0-2(102): missing-source handling |  |
+| PASS | P0-2(102): independent single-writer rationale |  |
+| PASS | P0-3(102): S00 image baseline json |  |
+| PASS | P0-3(102): S05 new-vs-reused |  |
+| PASS | P0-3(102): baseline-aware cleanup wording |  |
+| PASS | P0-3(102): reuse preserved |  |
+| PASS | P0-3(102): no empty-baseline requirement |  |
+| PASS | order(§6.5): S12 -> stop budget -> summary -> S13 -> addendum | {'**S12**': 274, '停 Windows 预算监控': 901, '生成 `08-budget/budget_summary.json`': 944, '**S13 最终封存': 1119, 'post-seal-addendum': 1396} |
+
+TOTAL=118 PASS=118 FAIL=0
